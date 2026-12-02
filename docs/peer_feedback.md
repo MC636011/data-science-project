@@ -11,8 +11,9 @@ A classmate reviewing the latest portfolio said the new Semester Project final g
 - Added the Semester Project folder with the final-report summary, archive inventory, source-data record, limitations, reproduction notes, and regenerated SVG figures.
 - Updated the reflection, submission checklist, and rubric checklist to match the final portfolio structure.
 
-## Corresponding commit
-The feedback-based restructure was implemented in commit [`f34e545`](https://github.com/mc636011/data-science-project/commit/f34e545d93d934a50c8b09dcf47bc6ec4cfc0de5). The project files were subsequently standardized under `projects/semester-project/`.
+## Corresponding commits
+- Feedback-based restructure: [`f34e545`](https://github.com/mc636011/data-science-project/commit/f34e545d93d934a50c8b09dcf47bc6ec4cfc0de5).
+- Final `semester-project` naming and path cleanup: [`10f8527`](https://github.com/mc636011/data-science-project/commit/10f8527454150025218fba2007336fd3004decb1).
 
 ## Verification
 - The Semester Project is the first project listed on the portfolio page.
