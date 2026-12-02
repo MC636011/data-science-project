@@ -7,12 +7,12 @@
 If the Pages URL returns 404, open **Settings → Pages** and enable Pages from the `main` branch with the `/(root)` folder.
 
 ## Repository contents
-- **Main showcase:** `projects/assignment03-india-portfolio-optimization/`
-  - CISC7204 Final Group Project
+- **Main showcase:** `projects/semester-project/`
+  - CISC7204 Semester Project
   - Explicitly labeled as six-person group work
   - Includes the project README, archive inventory, source-data record, requirements, and regenerated SVG figures
-- **Secondary group work:** `projects/assignment01-flight-delay/`
-- **Secondary group work:** `projects/assignment02-income-inequality/`
+- **Bonus secondary group work:** `projects/assignment01-flight-delay/`
+- **Bonus secondary group work:** `projects/assignment02-income-inequality/`
 
 ## Reflection and feedback
 - Reflection: `docs/reflection.md`
@@ -23,4 +23,8 @@ If the Pages URL returns 404, open **Settings → Pages** and enable Pages from 
 - Large raw datasets are documented but not committed.
 - Dataset sources and attribution are included in project README files.
 - Group size and team membership are clearly labeled.
-- Assignment 03 states its in-sample limitation and the defective Nifty benchmark diagnostic.
+- The Semester Project states its in-sample limitation and the defective Nifty benchmark diagnostic.
+
+## Forum registration content
+- Create the portfolio-details thread under your own name before **2026DEC05 11:00 pm**.
+- Create the Assignment 01 and Assignment 02 bonus-link thread under your own name before **2026DEC05 11:00 pm**.

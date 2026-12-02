@@ -1,15 +1,23 @@
 # Rubric self-check
 
-| Requirement | Evidence |
-|---|---|
-| Repository is logically organized | Root README, `docs/`, one main Assignment 03 project folder, and two secondary assignment project folders are used. |
-| Assignment 03 is the main showcase | `projects/assignment03-india-portfolio-optimization/` is listed first in the root README and portfolio page. |
-| Assignment 03 is explicitly labeled as six-person group work | The Assignment 03 README, root README, `index.md`, and `index.html` list all six team members and mark the work as a six-person group project. |
-| Earlier two-person group assignments are secondary | Assignment 01 and Assignment 02 remain in separate project folders and are labeled as secondary work in the README and portfolio page. |
-| Wine Quality personal project is removed | No `projects/personal-wine-quality/` folder or Wine Quality links remain. |
-| Project READMEs contain research question, source, methods, findings, limitation, and run instructions | See each project `README.md`. |
-| Dependencies are listed | See root `requirements.txt` and Assignment 03 `requirements.txt`. |
-| Visualizations are readable and linked to findings | Assignment 03 includes three regenerated SVG figures; secondary assignments include SVG figures in their own `images/` folders. |
-| Portfolio page includes introduction, skills, projects, findings, limitations, repository links, and status | See `index.md` and `index.html`. |
-| Reflection and peer feedback are documented | See `docs/reflection.md` and `docs/peer_feedback.md`. |
-| Responsible sharing is addressed | Raw-data rules, source attribution, group-work labels, and Assignment 03 limitations appear in the project documentation. |
+| Criterion | Status | Evidence |
+|---|---|---|
+| Project repository and organization — 15 points | Meets | Required text files are present; the repository is organized into `docs/` and three project folders; the main folder is clearly named `projects/semester-project/`; commits have descriptive messages. |
+| README and reproducibility — 25 points | Meets with minor limitation | READMEs explain research question, dataset source and permissions, methods, findings, limitations, dependencies, and run instructions. The lightweight showcase script regenerates the three SVG figures; original raw vendor CSVs and notebooks are documented in the archive inventory rather than duplicated. |
+| Analysis and visualizations — 20 points | Meets | The Semester Project addresses the research question and includes three labeled SVG visualizations. Findings are tied to the metrics table, and limitations are explicit. |
+| Portfolio content and presentation — 15 points | Meets | `index.md` and `index.html` include introduction, skills, project title, research question, visualization, findings, limitation, repository link, and status. Presentation is consistent. |
+| GitHub Pages deployment and testing — 15 points | Meets | The Pages site is publicly accessible; tested project and image URLs return HTTP 200. Peer feedback is recorded in `docs/peer_feedback.md`, and the feedback-based restructure commit is identified. |
+| Submission, reflection, and responsible sharing — 10 points | Meets | Both URLs are recorded; the reflection discusses demonstrated skills, limitations, feedback response, and a specific next improvement; responsible-sharing checks are documented. |
+
+## Self-check summary
+
+- Python script and requirements files are present and organized.
+- More than two readable visualizations are available across the portfolio.
+- README files explain research question, source, permissions, methods, findings, and limitations.
+- The Semester Project summary script was run successfully and regenerated three valid SVG files.
+- Findings match the code constants and generated visual evidence.
+- The website introduces the student and lists technical skills.
+- Project cards include title, research question, visualizations, findings, limitation, repository links, and status.
+- The live Pages website and tested image URLs open successfully.
+- Peer review, improvement, and responsible sharing are documented.
+- Final forum registration must be completed under the student's own name before the deadline.
