@@ -5,29 +5,32 @@ title: WANG YU MENG | Data Science Portfolio
 # WANG YU MENG (MC636011) — Data Science Portfolio
 
 ## About me
-I am developing practical skills in Python data analysis, reproducible research, visualization, and technical communication. This portfolio separates my individual project from two group assignments so the contribution context is clear.
+I am developing practical skills in Python data analysis, reproducible research, financial data visualization, and technical communication. This portfolio now presents the CISC7204 final group project as the main showcase and keeps the two earlier two-person group assignments as secondary examples of my work.
 
 ## Technical skills
-- Python, pandas, NumPy, and Jupyter Notebook workflows
+- Python, pandas, NumPy, SciPy, and Jupyter Notebook workflows
+- Mean-variance portfolio optimization, Monte Carlo simulation, and risk-adjusted performance metrics
 - Data cleaning, aggregation, exploratory analysis, and statistical summaries
 - Matplotlib and Seaborn visualization
 - Git, GitHub, GitHub Pages, and reproducible documentation
 
-## Individual work
+## Main showcase — six-person group work
 
-### Wine Quality Analysis
-**Folder:** [projects/personal-wine-quality](projects/personal-wine-quality)  
-**Research question:** Which physicochemical properties most influence red wine quality?
+### Portfolio Optimization and Risk-Adjusted Performance in the Indian Equity Market
+**Folder:** [projects/assignment03-india-portfolio-optimization](projects/assignment03-india-portfolio-optimization)  
+**Project type:** CISC7204 Final Group Project — **six-person group work**  
+**Team:** ZHOU ZHUO (MC636087); WANG YU MENG (MC636011); WU CHI KEI (MC635696); WANG YATONG (MC631363); JIANG CHENG SI (MC641612); CHEN YI XUAN (MC641839)  
+**Research question:** Do mean-variance optimised portfolios achieve better out-of-sample risk-adjusted performance than an equal-weighted portfolio when applied to Indian large-cap equities?
 
-![Wine quality correlation matrix](projects/personal-wine-quality/images/fig1_correlation_heatmap.svg)
+![Efficient frontier](projects/assignment03-india-portfolio-optimization/images/efficient_frontier.svg)
 
-**Key findings:** Alcohol is positively correlated with quality at approximately **0.48**, while volatile acidity is negatively correlated at approximately **-0.39**. Mean alcohol rises from **9.96%** for quality 3 wine to **12.09%** for quality 8 wine.
+**Key findings:** Maximum Sharpe achieved an annualized Sharpe of **1.143**, ahead of Equal Weight at **0.793** and Minimum Variance at **0.597**. It produced an annualized mean return of **30.60%**, but concentrated **55.97%** in Bharti Airtel. Minimum Variance had the lowest volatility at **13.90%** and shallowest drawdown at **−15.32%**.
 
-**Limitation:** The sample covers Portuguese Vinho Verde red wine and uses subjective expert quality scores, so the findings do not generalize to all wines.
+**Limitation:** Weights were fitted and evaluated on the same 85 months, so the result is in-sample. The planned out-of-sample split was deferred and the Nifty 50 benchmark diagnostic was affected by a date-parsing defect.
 
 **Status:** Completed
 
-## Group Assignment 01
+## Secondary group work
 
 ### U.S. Domestic Flight Delay Pattern Analysis
 **Folder:** [projects/assignment01-flight-delay](projects/assignment01-flight-delay)  
@@ -36,13 +39,11 @@ I am developing practical skills in Python data analysis, reproducible research,
 
 ![Monthly flight delay trend](projects/assignment01-flight-delay/images/monthly_trend.svg)
 
-**Key findings:** The overall delay rate is about **19.2%**. Aloha Airlines has the lowest delay rate at about **7.1%**, while Peninsula Airways has the highest overall rate at about **31.5%**. June is the worst month at **23.1%**, while September is best at **14.9%**.
+**Key findings:** The overall delay rate is about **19.2%**. Aloha Airlines has the lowest delay rate at about **7.1%**, while June is the worst month at **23.1%** and September is best at **14.9%**.
 
 **Limitation:** The data is aggregated by carrier, airport, and month, so it cannot prove passenger-level causality.
 
 **Status:** Completed
-
-## Group Assignment 02
 
 ### Income Inequality Across UK Local Authorities
 **Folder:** [projects/assignment02-income-inequality](projects/assignment02-income-inequality)  

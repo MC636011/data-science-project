@@ -1,6 +1,7 @@
 # Income Inequality Across UK Local Authorities
 
-**Project type:** Group Assignment 02  
+**Project type:** Group Assignment 02 — two-person group  
+**Showcase level:** Secondary portfolio project  
 **Team:** MC636087 ZHOU ZHUO; MC636011 WANG YU MENG  
 **Status:** Completed
 

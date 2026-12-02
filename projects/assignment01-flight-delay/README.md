@@ -1,6 +1,7 @@
 # U.S. Domestic Flight Delay Pattern Analysis
 
-**Project type:** Group Assignment 01  
+**Project type:** Group Assignment 01 — two-person group  
+**Showcase level:** Secondary portfolio project  
 **Team:** MC636087 ZHOU ZHUO; MC636011 WANG YU MENG  
 **Status:** Completed
 
