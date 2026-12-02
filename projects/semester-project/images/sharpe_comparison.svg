@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="390" viewBox="0 0 640 390">
+<rect width="100%" height="100%" fill="white"/>
+<text x="320" y="30" text-anchor="middle" font-family="Arial" font-size="18" font-weight="bold" fill="#0f172a">Annualized Sharpe ratio</text>
+<line x1="75" y1="320" x2="590" y2="320" stroke="#334155" stroke-width="1.5"/>
+<line x1="75" y1="320" x2="75" y2="60" stroke="#334155" stroke-width="1.5"/>
+<text x="332.5" y="362" text-anchor="middle" font-family="Arial" font-size="13" fill="#334155">Portfolio</text>
+<text x="22" y="190.0" text-anchor="middle" font-family="Arial" font-size="13" fill="#334155" transform="rotate(-90 22 190.0)">Annualized Sharpe</text>
+<rect x="135.1" y="175.7" width="72.1" height="144.3" fill="#2563eb"/>
+<text x="171.1" y="167.7" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#0f172a">0.793</text>
+<text x="171.1" y="344" text-anchor="middle" font-family="Arial" font-size="12" fill="#334155">Equal Weight</text>
+<rect x="306.8" y="112.0" width="72.1" height="208.0" fill="#dc2626"/>
+<text x="342.8" y="104.0" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#0f172a">1.143</text>
+<text x="342.8" y="344" text-anchor="middle" font-family="Arial" font-size="12" fill="#334155">Max Sharpe</text>
+<rect x="478.4" y="211.4" width="72.1" height="108.6" fill="#059669"/>
+<text x="514.5" y="203.4" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#0f172a">0.597</text>
+<text x="514.5" y="344" text-anchor="middle" font-family="Arial" font-size="12" fill="#334155">Min Variance</text>
+</svg>
